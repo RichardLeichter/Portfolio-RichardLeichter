@@ -112,8 +112,9 @@ document.head.appendChild(projectStyles);
 const projects = [
     { title: "Tear de Crônicas", desc: "Plataforma minimalista para escrita de histórias e crônicas com temas visuais dinâmicos.", link: "https://teardecronicas.vercel.app", lkd: "https://github.com/RichardLeichter/Tear_de_Cronicas", tech: ["devicon-html5-plain", "devicon-css3-plain", "devicon-javascript-plain"] },
     { title: "Palavra Secreta", desc: "Game interativo de adivinhação de palavras desenvolvido com React e lógica avançada.", link: "#", lkd: "https://github.com/RichardLeichter/Palavra_secreta", tech: ["devicon-react-original", "devicon-css3-plain"] },
-    { title: "Dashboard Corp", desc: "Esse projeto não é real, apenas demonstrativo, caso clique em Github, você será encaminhado para meu Github.", link: "#", lkd: "https://github.com/RichardLeichter", tech: ["devicon-typescript-plain", "devicon-react-original", "devicon-tailwindcss-original"] },
-    { title: "API Gateway", desc: "Esse projeto não é real, apenas demonstrativo, caso clique em Github, você será encaminhado para meu Github.", link: "#", lkd: "https://github.com/RichardLeichter", tech: ["devicon-python-plain", "devicon-nodejs-plain"] }
+    { title: "Rei do Monte", desc: "Jogo de cartas multiplayer em pop art, com salas por código, robôs, modos de jogo e partidas em tempo real.", link: "https://reidomonte.vercel.app", lkd: "https://github.com/RichardLeichter/Rei-Do-Monte", tech: ["devicon-typescript-plain", "devicon-react-original", "devicon-tailwindcss-original"] },
+    { title: "BoxFactory", desc: "Jogo relaxante de construir fábricas com esteiras, máquinas, energia e biomas diferentes.", link: "https://boxfactory1.vercel.app", lkd: "https://github.com/RichardLeichter/boxfactory", tech: ["devicon-typescript-plain", "devicon-react-original", "devicon-tailwindcss-original"] },
+    { title: "A Maré que Sussurra", desc: "Visual novel de terror cósmico lovecraftiano, com escolhas, capítulos, finais e arte em nanquim.", link: "https://oiluminado.vercel.app", lkd: "https://github.com/RichardLeichter/O-Farol.", tech: ["devicon-typescript-plain", "devicon-react-original", "devicon-tailwindcss-original"] }
 ];
 
 const track = document.getElementById('track');
